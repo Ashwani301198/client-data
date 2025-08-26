@@ -9,6 +9,7 @@ public class ClientDataApplication {
 	public static void main(String[] args) {
 		System.out.println("****** Welcome to Client Data Application... ******");
 		SpringApplication.run(ClientDataApplication.class, args);
+
 	}
 }
 
