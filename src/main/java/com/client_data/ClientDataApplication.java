@@ -11,3 +11,5 @@ public class ClientDataApplication {
 		SpringApplication.run(ClientDataApplication.class, args);
 	}
 }
+
+
